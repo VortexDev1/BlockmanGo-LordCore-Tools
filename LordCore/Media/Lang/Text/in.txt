@@ -1,0 +1,3 @@
+
+gui_bird_pack_info_gather1=Collect:%1.f in %.1f sec
+gui_bird_pack_info_convert1=Convert:%1.f in %.1f sec

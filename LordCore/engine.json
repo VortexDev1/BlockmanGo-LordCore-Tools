@@ -1,0 +1,10 @@
+{
+"config" : {
+	"EnableHighEffectActor" : true,
+	"EnableFilterAdditional" : false,
+	"EnableFilterAdditional" : false,
+	"EnableDistortion" : false,
+	"EnableCalcThread" : false,
+	"EnableStreamThread" : false	
+}
+}

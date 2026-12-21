@@ -13,4 +13,4 @@
 - I might release source code for it and add a android and linux build soon 
 - also clothes might not work perfectly so u have to fix it if you found any issue
 
-credits of tools : ##iikj
+credits of tools : **iikj(tAreleka089)**
